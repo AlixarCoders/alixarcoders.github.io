@@ -2,6 +2,8 @@ export const blog = {
     es: {
         layoutTitle: 'AlixarCoders - Novedades y Blog',
         subtitulo: 'Todas las noticias, avisos y actualizaciones de la comunidad.',
+        btnLeerMas: "Leer artículo completo",
+        back: "← Volver al blog",
 
         entradas: [
             {
@@ -15,6 +17,9 @@ export const blog = {
     en: {
         layoutTitle: 'AlixarCoders - News and Blog',
         subtitulo: 'All community news, announcements, and updates.',
+        btnLeerMas: "Read full article",
+        back: "← Back to blog",
+
 
         entradas: [
             {

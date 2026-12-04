@@ -1,0 +1,35 @@
+local_backend: true
+
+backend:
+  name: github
+  repo: usuario/repo-temporal # No se usará en local, pero Decap pide que exista
+
+media_folder: "public/images/blog"
+public_folder: "/images/blog"
+
+collections:
+  - name: "blog_es"
+    label: "Blog (Español)"
+    folder: "src/content/blog/es"
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    fields:
+      - { label: "Título", name: "title", widget: "string" }
+      - { label: "Fecha", name: "date", widget: "string" }
+      - { label: "Descripción", name: "description", widget: "text" }
+      - { label: "Categoría", name: "category", widget: "string" }
+      - { label: "Contenido", name: "body", widget: "markdown" }
+      - { label: "Imagen principal", name: "image", widget: "image", required: false }
+
+  - name: "blog_en"
+    label: "Blog (English)"
+    folder: "src/content/blog/en"
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    fields:
+      - { label: "Title", name: "title", widget: "string" }
+      - { label: "Date", name: "date", widget: "string" }
+      - { label: "Description", name: "description", widget: "text" }
+      - { label: "Category", name: "category", widget: "string" }
+      - { label: "Content", name: "body", widget: "markdown" }
+      - { label: "Imagen principal", name: "image", widget: "image", required: false }

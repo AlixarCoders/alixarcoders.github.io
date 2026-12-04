@@ -10,6 +10,12 @@ export const index = {
         decalogoTitle: "Decálogo para 🌈 Unicornios de AlixarCoders",
         decalogoSubtitle: "🍝 Zona libre de código spaghetti",
 
+        //Textos eslogan
+        s1: "Somos ",
+        s2: "Unicornios ",
+        s3: "FULL STACK ",
+        s4: "WEB DEVELOPERS",
+
         // Textos de los recursos
         recurso1Title: "Tablón visual",
         recurso1Desc: "Infografías, resúmenes y cheatsheets compartidos por la comunidad.",
@@ -43,6 +49,12 @@ export const index = {
         recursosTitle: "Community Resources",
         decalogoTitle: "Decalogue for 🌈 AlixarCoders Unicorns",
         decalogoSubtitle: "🍝 Spaghetti code-free zone",
+
+        //Textos eslogan
+        s1: "We are ",
+        s2: "Unicorns ",
+        s3: "FULL STACK ",
+        s4: "WEB DEVELOPERS",
 
         recurso1Title: "Visual Board",
         recurso1Desc: "Infographics, summaries, and cheatsheets shared by the community.",

@@ -12,7 +12,8 @@
     "astro": "astro"
   },
   "dependencies": {
-    "astro": "^7.4.1"
+    "astro": "^7.4.1",
+    "decap-cms-app": "^3.17.3"
   },
   "allowScripts": {
     "esbuild": true
