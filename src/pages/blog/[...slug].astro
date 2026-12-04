@@ -1,0 +1,48 @@
+---
+import Layout from "../../layouts/layout.astro";
+import { getCollection, render, type CollectionEntry } from "astro:content";
+import { getLangFromUrl, useTranslations } from "../../i18n/utils";
+
+const lang = getLangFromUrl(Astro.url);
+const t = useTranslations(lang);
+
+export async function getStaticPaths() {
+  const posts = await getCollection("blog", ({ id }: CollectionEntry<"blog">) =>
+    id.startsWith("es/"),
+  );
+
+  return posts.map((post: CollectionEntry<"blog">) => ({
+    params: { slug: post.id.replace(/^es\//, "") },
+    props: { post },
+  }));
+}
+
+const { post } = Astro.props;
+const { Content } = await render(post);
+---
+
+<Layout title={`${post.data.title} — AlixarCoders`}>
+  <article class="container py-5">
+    <a href="/blog" class="btn btn-link px-0 mb-3">
+      {t("back")}
+    </a>
+    <br />
+    <span class="badge bg-accent text-dark mb-2 d-inline-block">
+      {post.data.category}
+    </span>
+    <h1 class="display-5 fw-bold mb-2">{post.data.title}</h1>
+    <p class="text-muted mb-4">{post.data.date}</p>
+    <hr />
+    <div class="mt-4 clearfix">
+      {post.data.image && (
+        <img
+          src={post.data.image}
+          alt={post.data.title}
+          class="img-fluid float-md-end ms-md-4 mb-3"
+          style="max-height: 420px;"
+        />
+      )}
+      <Content />
+    </div>
+  </article>
+</Layout>
