@@ -52,26 +52,31 @@ La web principal está construida con **Bootstrap 5.3**, soporta **modo claro/os
 
 ---
 
-## ⚙️ Cómo usar este repositorio
+## ⚙️ Desarrollo y despliegue
 
-1. Clona el proyecto:
+Requisitos: Node.js `>=22.12.0` y npm.
+
+1. Clona el proyecto e instala las dependencias:
    ```bash
    git clone https://github.com/AlixarCoders/alixarcoders.github.io
    cd alixarcoders.github.io
+   npm ci
    ```
 
-2. Estructura básica:
+2. Inicia el servidor de desarrollo:
    ```
-   ├── index.html
-   ├── assets/
-   │   ├── css/styles.css
-   │   ├── js/main.js
-   │   ├── images/logo/logo.svg
-   │   └── og-image.png
+   npm run dev
    ```
 
-3. Abre `index.html` en tu navegador.  
-   La web está preparada para GitHub Pages.
+3. Genera y previsualiza la versión de producción:
+   ```bash
+   npm run build
+   npm run preview
+   ```
+
+El workflow de GitHub Actions compila el sitio y lo despliega en GitHub Pages al
+actualizar la rama `main`. El repositorio `alixarcoders.github.io` se publica
+como sitio de usuario, por lo que las rutas del sitio parten de `/`.
 
 ---
 
