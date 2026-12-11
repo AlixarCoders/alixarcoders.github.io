@@ -1,8 +1,12 @@
 local_backend: true
 
+
 backend:
   name: github
-  repo: usuario/repo-temporal # No se usará en local, pero Decap pide que exista
+  repo: AlixarCoders/alixarcoders.github.io
+  branch: main
+  base_url: https://alixarcoders-oauth.olfrolova712.workers.dev
+  auth_endpoint: auth
 
 media_folder: "public/images/blog"
 public_folder: "/images/blog"
